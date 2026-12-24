@@ -1,0 +1,2 @@
+no-odd-square: candidates_v3<=1=3145723 survivors=22 (5<=n<=1000000000)
+popcount<=6 checked=767855

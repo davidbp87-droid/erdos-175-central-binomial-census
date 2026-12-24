@@ -1,0 +1,4 @@
+Clean-copy test 2026-12-24: fresh dir with census175.c, verify175.py, survivors.txt, f_le_6.txt
+gcc -O2 -o census175 census175.c && ./census175 10000000 -> candidates_v3<=1=151547 survivors=22
+sorted survivors: 6 7 9 10 11 12 21 22 28 29 30 31 36 37 54 55 57 58 110 171 784 786
+python3 verify175.py survivors.txt f_le_6.txt -> ALL CHECKS PASSED (incl. brute force to 200000, negative controls)
