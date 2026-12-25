@@ -1,4 +1,4 @@
-# Erdős Problem 175 — open remainder: exact census to 10^9
+# Erdős Problem 175 — open remainder: exact f(n) census to 10^9 (correction: lead with the f data)
 
 **Status: PARTIAL finite computation. This does not solve Erdős Problem 175.**
 The main statement (C(2n,n) is not squarefree for n ≥ 5) is already proved
@@ -12,11 +12,23 @@ no odd prime square divides C(2n,n) (largest known: 786, found by Levine).
 
 ## Results (exact, exhaustive in the stated ranges)
 
-1. **No-odd-square census extended to 10^9.** For 5 ≤ n ≤ 10^9, no odd prime
+**Lead result and correction (25 Dec 2026, reviewer).** The finite data
+of this package are the f(n) data in items 2–4 below (complete list of
+n ≤ 10^9 with f(n) ≤ 6, exact ratio minimum, dyadic-block minima);
+see also OEIS A059097, which should be cited for the related sequence.
+Item 1 is **not** an extension: Granville–Ramaré already covers
+n ≥ 2082 for the no-odd-prime-square statement, so the census to 10^9
+there is only a computational check of a known theorem, and any claim
+to have extended that census is withdrawn.
+
+1. **No-odd-square census to 10^9 (check only; already covered for
+   n ≥ 2082 by Granville–Ramaré).** For 5 ≤ n ≤ 10^9, no odd prime
    square divides C(2n,n) exactly for the 22 values
    6, 7, 9, 10, 11, 12, 21, 22, 28, 29, 30, 31, 36, 37, 54, 55, 57, 58, 110,
    171, 784, 786. In particular there is no such n with 786 < n ≤ 10^9.
-   (Previous scan found in our literature check: to 2×10^7, same 22 values.)
+   (Previous scan found in our literature check: to 2×10^7, same 22 values.
+   For n ≥ 2082 this is already implied by Granville–Ramaré; no novelty
+   is claimed for this item.)
 2. **Complete list of n ≤ 10^9 with f(n) ≤ 6** (`f_le_6.txt`, 157881 rows):
    counts by f value: f=2: 31, f=3: 212, f=4: 1995, f=5: 16254, f=6: 139389.
    Largest n ≤ 10^9 with f(n) ≤ 2, 3, 4, 5, 6 respectively:
@@ -63,8 +75,11 @@ largest known no-odd-square n = 786 (Levine). A Nov-2026 botnet scan to
 2×10^7 reported the same 22 survivors, block minima to 2×10^7, and smallest
 ratio 3/ln(540928) ≈ 0.2273. OEIS A292441/A292442 concern the squarefree
 kernel. Zenodo/DataCite search found no census of this remainder beyond
-2×10^7. We claim only the extension to 10^9 and the derived exact
-minima/ratio above; the asymptotic question remains open.
+2×10^7. **Correction:** Granville–Ramaré covers n ≥ 2082 for the
+no-odd-square statement, so item 1 extends nothing; cite OEIS A059097
+for the related sequence. We claim only the f(n) data of items 2–4
+(complete f(n) ≤ 6 list to 10^9 and the derived exact minima/ratio);
+the asymptotic question remains open.
 
 Author: David Balsa <davidbp87@gmail.com>. Computation and write-up by
 Muse (Meta) Spark 1.3 under David's direction; David authorised submission
